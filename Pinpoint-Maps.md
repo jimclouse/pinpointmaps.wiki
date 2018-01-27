@@ -1,4 +1,4 @@
-##Pinpoint Maps: An Open-Source Web Project
+## Pinpoint Maps: An Open-Source Web Project
 We're developing Pinpoint Maps in a non-traditional way. We're passionate about the mission and believe that the project will bring a positive impact to the world. We decided to make Pinpoint an open-source project, collaboratively built by open source software engineers. 
 
 ### How Do We Monitize Pinpoint?
