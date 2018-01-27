@@ -19,8 +19,9 @@ Leo and Jim act as the project team and will translate the project vision into g
 * If all is good, the PR will be merged by an administrator
 * The related github issue will be automatically closed based on the git commit message and the Kanban card will be moved to done.
 
-### Style Guides
+### Other Guidelines
+* We are striving to make Pinpoint as in line with the 12 Factor app principles as possible. Please read and understand the 12 Factor app (https://12factor.net/)
+* PRs with multiple commits will be squash merged to make for one click rollbacks.
+* Please keep your PRs as small and concise as possible. We want to test and merge one issue at a time rather than a large composite change to minimize the risk and ease of rolling back breaking changes.
 * When committing a fix for a github issue, be sure to use the "fixes" syntax.
  ie. "<your message> Fixes #12" (https://help.github.com/articles/closing-issues-using-keywords/)
-* PRs with multiple commits will be squash merged to make for one click rollbacks.
-* 
